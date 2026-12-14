@@ -9,6 +9,12 @@ BikePed Portal employs QAQC flags to all permanent count locations. The QAQC fla
   
 For more details on how the calculations were determined please refer to [McNeil and Tufte (2018)](https://nitc.trec.pdx.edu/research/project/1026/Biking_and_Walking_Quality_Counts:_Using_%E2%80%9CBikePed_Portal%E2%80%9D_Counts_to_Develop_Data_Quality_Checks).  
   
+## Distinguish zero counts from missing values
+
+When preparing a count file, keep recorded zeros and missing observations separate. Replacing missing values with zeros can create an artificial zero run. Before using a flagged run in a summary, check the original records and any available maintenance notes.
+
+In the [Helsinki bicycle-count workbook example](https://spreadsheettoapp.ai/case-studies/helsinki-cycle-coverage#workbook-evidence), the west-side counter on Pitkäsilta has 24 numeric zeros on 12 June 2026. The east-side counter has 24 blank count cells for the same day. The example identifies the original Excel ranges and provides a CSV export that preserves the distinction.
+
 ## How to use the QAQC tool  
 
 ### Step 1: Select a flow detector
